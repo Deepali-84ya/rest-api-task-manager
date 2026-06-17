@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager API Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Task Manager</h1>
+      <p>RESTful API Design & Integration Project</p>
+    </header>
+
+    <section class="card">
+      <h2>Add New Task</h2>
+      <form id="taskForm">
+        <input type="text" id="title" placeholder="Task title" required />
+        <textarea id="description" placeholder="Task description"></textarea>
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>All Tasks</h2>
+      <div id="taskList"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
